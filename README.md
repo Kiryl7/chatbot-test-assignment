@@ -17,6 +17,10 @@
 - обращение к БД только из API-слоя и серверных сервисов
 - Supabase service role используется только на сервере
 
+## 🎥 Demo Video
+
+https://drive.google.com/file/d/18WfAr5eXaFRLh2FplvTampQ7A8nHLeAM/view?usp=sharing
+
 ## Архитектура
 
 ```text
